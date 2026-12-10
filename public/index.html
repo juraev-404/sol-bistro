@@ -7,92 +7,78 @@
 <meta name="robots" content="noindex,nofollow">
 <title>SOL — городское бистро — демонстрационный проект</title>
 <link rel="stylesheet" href="assets/common.css?v=2">
+<link rel="stylesheet" href="assets/sol.css?v=1">
 <script defer src="assets/common.js"></script>
 </head>
 <body class="sol" data-site="sol">
-<div class="demo-strip">Демонстрационный проект для портфолио · <a href="https://portfolio7.ru/portfolio-demos/">все работы</a>
-</div>
-<header class="site-header shell"><a class="logo" href="./">SOL</a><nav class="nav" id="main-nav" aria-label="Основная навигация"><a href="#menu">Меню</a><a href="#story">О бистро</a><a href="#visit">Бронирование</a><a href="https://portfolio7.ru/portfolio-demos/">Все проекты ↗</a></nav><div class="header-actions">
-<button class="button" data-open="request-dialog">Забронировать <span>↗</span></button><button class="menu-toggle" type="button" data-menu-toggle aria-controls="main-nav" aria-expanded="false">Меню ☰</button>
-</div></header><main><section class="hero image sol-img"><div class="shell">
-<p class="eyebrow section-kicker">Городское бистро / концепция</p>
-<h1>Вечер, который<br>хочется продлить.</h1>
-<p class="lead">Сезонная кухня, тёплый свет и место за столом для своих.</p>
-<div class="hero-actions">
-<button class="button" data-open="request-dialog">Выбрать стол <span>↗</span></button><a class="button light" href="#menu">Посмотреть меню ↘</a>
-</div>
-</div></section><section class="section shell" id="story"><div class="split">
-<div>
-<p class="eyebrow section-kicker">Немного о нас</p>
-<h2>Вкусно. Неспешно.<br>Вместе.</h2>
-</div>
-<div>
-<p class="lead">SOL — образ бистро для коротких встреч и длинных разговоров. В центре внимания — сезонные продукты, понятная еда и комфортная атмосфера.</p>
-<a href="#menu" class="text-link" style="margin-top:25px">Заглянуть в меню ↗</a>
-</div>
-</div></section><section class="section shell section-rule" id="menu"><div class="section-head">
-<div>
-<p class="eyebrow section-kicker">В меню / пример</p>
-<h2>Время за столом.</h2>
-</div>
-<p>Небольшое меню, в котором каждый найдёт что-то своё.</p>
-</div>
-<div class="menu-list">
-<div class="dish">
-<div>
-<h3>Томаты и страчателла</h3>
-<p>базилик, оливковое масло, закваска</p>
-</div>
-<b>720 ₽</b>
-</div>
-<div class="dish">
-<div>
-<h3>Паста с лесными грибами</h3>
-<p>пармезан, тимьян, сливочный соус</p>
-</div>
-<b>890 ₽</b>
-</div>
-<div class="dish">
-<div>
-<h3>Буррата и персик</h3>
-<p>руккола, фисташка, мёд</p>
-</div>
-<b>790 ₽</b>
-</div>
-<div class="dish">
-<div>
-<h3>Рыба на гриле</h3>
-<p>лимон, молодые овощи, травы</p>
-</div>
-<b>1 290 ₽</b>
-</div>
-<div class="dish">
-<div>
-<h3>Тёплый хлеб</h3>
-<p>взбитое масло, морская соль</p>
-</div>
-<b>320 ₽</b>
-</div>
-<div class="dish">
-<div>
-<h3>Баскский чизкейк</h3>
-<p>ягоды, ваниль, сливки</p>
-</div>
-<b>560 ₽</b>
-</div>
-</div></section><section class="quote-wrap" id="visit"><div class="shell">
-<p class="quote">«За хорошим столом всегда находится время друг для друга».</p>
-<div style="text-align:center;margin-top:32px"><button class="button light" data-open="request-dialog">Выбрать дату и время ↗</button></div>
-</div></section></main><footer class="footer"><div class="shell">
-<div class="footer-top">
-<div>
-<a href="./" class="logo">SOL</a><p class="lead" style="font-size:12px;margin-top:12px">Бистро для встреч и долгих разговоров.</p>
-</div>
-<div class="footer-nav">
-<a href="#menu">Меню</a><a href="#story">О бистро</a><a href="#visit">Бронирование</a><a href="https://portfolio7.ru/portfolio-demos/">Все проекты ↗</a>
-</div>
-</div>
-<small>Демонстрационный проект для портфолио. Название и содержание вымышлены.</small>
+<div class="demo-strip">Демонстрационный проект для портфолио · <a href="https://portfolio7.ru/portfolio-demos/">Все работы</a></div>
+<header class="site-header shell">
+  <a class="logo" href="./" aria-label="SOL — на главную">SOL<span aria-hidden="true">.</span></a>
+  <nav class="nav" id="main-nav" aria-label="Основная навигация">
+    <a href="#menu">Меню</a><a href="#story">О бистро</a><a href="#visit">Бронирование</a>
+  </nav>
+  <div class="header-actions">
+    <button class="button" type="button" data-open="request-dialog">Забронировать</button>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="main-nav" aria-expanded="false">Разделы</button>
+  </div>
+</header>
+<main>
+  <section class="hero shell" aria-labelledby="sol-intro">
+    <div class="hero-copy">
+      <p class="eyebrow">SOL / Городское бистро</p>
+      <h1 id="sol-intro">Вечер, который хочется <em>продлить.</em></h1>
+      <p class="lead">Сезонная кухня, тёплый свет и место за столом для своих.</p>
+      <div class="hero-actions">
+        <button class="button" type="button" data-open="request-dialog">Выбрать стол</button>
+        <a class="button light" href="#menu">Смотреть меню</a>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="assets/sol-hero.webp" alt="Интерьер бистро с тёплым вечерним освещением" fetchpriority="high">
+      <figcaption>Вечер в SOL</figcaption>
+    </figure>
+  </section>
+  <section class="menu-section shell" id="menu" aria-labelledby="sol-menu">
+    <div class="section-head">
+      <div><p class="eyebrow section-kicker">01 / Меню</p><h2 id="sol-menu">К столу</h2></div>
+      <p>Пример сезонного меню.</p>
+    </div>
+    <div class="menu-list">
+      <div class="menu-group">
+        <h3>Начать и разделить</h3>
+        <div class="dish"><div><h4>Томаты и страчателла</h4><p>Базилик, оливковое масло, закваска</p></div><b>720 ₽</b></div>
+        <div class="dish"><div><h4>Буррата и персик</h4><p>Руккола, фисташка, мёд</p></div><b>790 ₽</b></div>
+        <div class="dish"><div><h4>Тёплый хлеб</h4><p>Взбитое масло, морская соль</p></div><b>320 ₽</b></div>
+      </div>
+      <div class="menu-group">
+        <h3>Горячее и десерт</h3>
+        <div class="dish"><div><h4>Паста с лесными грибами</h4><p>Пармезан, тимьян, сливочный соус</p></div><b>890 ₽</b></div>
+        <div class="dish"><div><h4>Рыба на гриле</h4><p>Лимон, молодые овощи, травы</p></div><b>1 290 ₽</b></div>
+        <div class="dish"><div><h4>Баскский чизкейк</h4><p>Ягоды, ваниль, сливки</p></div><b>560 ₽</b></div>
+      </div>
+    </div>
+  </section>
+  <section class="visit" id="visit" aria-labelledby="sol-visit">
+    <div class="shell">
+      <div><p class="eyebrow section-kicker">02 / Бронирование</p><h2 id="sol-visit">Стол для вас</h2><p class="lead">Выберите дату, время и число гостей. Заявка тестовая: реальной брони не будет.</p></div>
+      <button class="button" type="button" data-open="request-dialog">Выбрать дату и время</button>
+    </div>
+  </section>
+  <section class="story shell" id="story" aria-labelledby="sol-story">
+    <div class="split">
+      <div><p class="eyebrow section-kicker">03 / О бистро</p><h2 id="sol-story">Без спешки</h2></div>
+      <p class="lead">SOL — концепция городского бистро для коротких встреч и длинных разговоров. В меню сезонные продукты и знакомые блюда, которыми удобно делиться.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell">
+  <div class="footer-top">
+    <a href="./" class="logo" aria-label="SOL — на главную">SOL<span aria-hidden="true">.</span></a>
+    <nav class="footer-nav" aria-label="Ссылки внизу страницы">
+      <a href="#menu">Меню</a><a href="#visit">Бронирование</a><a href="https://portfolio7.ru/portfolio-demos/">Все проекты</a>
+    </nav>
+  </div>
+  <small>Демонстрационный проект для портфолио. Название и содержание вымышлены.</small>
 </div></footer><dialog id="request-dialog" aria-labelledby="request-title"><div class="dialog-inner">
 <div class="dialog-head">
 <div>
@@ -115,7 +101,7 @@
 <option>4</option>
 <option>5</option>
 <option>6</option></select></label><p class="form-note">Это демонстрация: не указывайте настоящие контактные или платёжные данные. Заявка сохраняется на сервере примерно на неделю и не отправляется бизнесу.</p>
-<button class="button" type="submit">Отправить демо-заявку <span>↗</span></button><p class="status" data-status role="status" aria-live="polite"></p>
+<button class="button" type="submit">Отправить демо-заявку</button><p class="status" data-status role="status" aria-live="polite"></p>
 </form>
 </div></dialog>
 </body>

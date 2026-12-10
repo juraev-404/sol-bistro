@@ -1,0 +1,72 @@
+/* SOL — an intimate editorial bistro, independent of the shared demo theme */
+.sol { --bg:#f4e9d8; --fg:#34241b; --muted:#71544a; --accent:#78392e; --paper:#fff8ee; --line:#ccb49f; --r:4px; }
+.sol .shell { width:min(1200px,calc(100% - 72px)); }
+.sol h1,.sol h2,.sol h3,.sol .logo { font-family:Georgia,'Times New Roman',serif; font-weight:400; }
+.sol .demo-strip { background:#312018; color:#f5e5d4; }
+.sol .site-header { height:76px; }
+.sol .logo { font-size:42px; letter-spacing:-.08em; line-height:1; }
+.sol .logo span { color:var(--accent); }
+.sol .nav { gap:clamp(16px,3vw,34px); font-size:13px; }
+.sol .header-actions { gap:9px; }
+.sol .button { min-height:44px; gap:0; padding:12px 19px; font-size:13px; }
+.sol .button:hover { background:#592a22; }
+.sol .button.light:hover { background:#78392e0d; }
+.sol .eyebrow { color:#754336; letter-spacing:.13em; }
+.sol .hero { display:grid; grid-template-columns:minmax(0, .94fr) minmax(0, 1.06fr); min-height:0; isolation:auto; color:inherit; align-items:stretch; padding:26px 0 0; }
+.sol .hero::before { content:none; }
+.sol .hero-copy { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; background:#ecdbc5; padding:clamp(28px,5vw,76px); }
+.sol .hero h1 { font-size:clamp(43px,6.1vw,88px); line-height:.97; }
+.sol .hero h1 em { font-weight:400; color:var(--accent); }
+.sol .hero .lead { color:var(--muted); line-height:1.55; margin:20px 0 0; max-width:32ch; }
+.sol .hero .eyebrow { color:#754336; margin:0 0 21px; }
+.sol .hero-actions { gap:10px; margin-top:25px; }
+.sol .hero-art { position:relative; min-width:0; min-height:460px; margin:0; background:#4d2e23; }
+.sol .hero-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:55% 54%; }
+.sol .hero-art figcaption { position:absolute; bottom:14px; right:14px; background:#382218; color:#fbede1; font-size:11px; padding:5px 9px; }
+.sol .menu-section { padding:clamp(52px,8vw,100px) 0; }
+.sol .menu-section h2,.sol .story h2,.sol .visit h2 { font-size:clamp(39px,5.6vw,72px); }
+.sol .menu-section .section-head { margin:0 0 29px; }
+.sol .menu-section .section-kicker,.sol .story .section-kicker,.sol .visit .section-kicker { margin-bottom:11px; }
+.sol .menu-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.sol .menu-group { padding:clamp(17px,3vw,35px); background:#fff6e8; border:1px solid var(--line); }
+.sol .menu-group>h3 { font-style:italic; font-size:30px; color:var(--accent); margin:0 0 15px; }
+.sol .dish { padding:15px 0; gap:10px; }
+.sol .dish:last-child { padding-bottom:0; }
+.sol .dish h4 { font-family:Georgia,serif; font-weight:400; font-size:20px; line-height:1.15; margin:0; }
+.sol .dish p { font-size:12px; }
+.sol .dish b { white-space:nowrap; font-size:13px; font-variant-numeric:tabular-nums; }
+.sol .story { padding:clamp(45px,6vw,74px) 0; border-top:1px solid var(--line); }
+.sol .story .split { gap:30px; }
+.sol .visit { background:#6b3027; color:#ffefe0; padding:clamp(47px,7vw,87px) 0; }
+.sol .visit .section-kicker,.sol .visit .lead { color:#f0d7c5; }
+.sol .visit .lead { margin-top:13px; }
+.sol .visit .shell { display:flex; gap:28px; justify-content:space-between; align-items:center; }
+.sol .visit .button { background:#ffeddc; color:#572720; border-color:#ffeddc; }
+.sol .visit .button:hover { background:#fff7ee; }
+.sol dialog { border:1px solid var(--line); }
+.sol .form input,.sol .form select { min-width:0; font-size:16px; }
+.sol .form .status { font-size:14px; }
+.sol .icon-button,.sol .menu-toggle { min-height:44px; }
+.sol .icon-button { min-width:44px; }
+.sol .footer a:not(.logo):hover,.sol .nav a:hover { text-decoration:underline; text-underline-offset:5px; }
+@media (max-width:900px) { .sol .header-actions>.button { display:inline-flex; } }
+@media (max-width:720px) {
+  .sol .shell { width:calc(100% - 32px); }
+  .sol .hero { grid-template-columns:1fr; padding-top:14px; }
+  .sol .hero-art { min-height:0; aspect-ratio:16/9; }
+  .sol .hero h1 { font-size:clamp(43px,9vw,66px); }
+  .sol .menu-list { grid-template-columns:1fr; gap:12px; }
+  .sol .visit .shell { align-items:flex-start; flex-direction:column; }
+}
+@media (max-width:380px) {
+  .sol .header-actions>.button { padding-inline:10px; }
+  .sol .menu-toggle { padding-inline:8px; }
+  .sol .hero-copy { padding:24px 20px; }
+  .sol .hero h1 { font-size:40px; }
+  .sol .hero-actions .button { padding-inline:11px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .sol .button { transition:none; }
+  .sol .button:hover { transform:none; }
+}
